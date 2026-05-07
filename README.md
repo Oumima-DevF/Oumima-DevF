@@ -1,7 +1,7 @@
 # Hi there, I'm Oumaima! 👋
 ### Full-Stack Developer | Flutter 📱 | Django 🐍 | PHP 🐘
 
-- 🌍 Based in Morocco, seeking opportunities in **Canada** 🇨🇦.
+- 🌍 Based in Morocco
 - 🚀 Currently building a **VOD Platform** from scratch.
 - 💻 Tech Stack: **Flutter, Dart, Python, Django, JavaScript, PHP, SQL**.
 - 📫 How to reach me: bensidoumaima5@gmail.com
